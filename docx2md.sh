@@ -111,7 +111,7 @@ for lesson in "${LESSONS[@]}"; do
         # Change to exports directory for relative media paths
         cd "$exports_path"
         
-        if pandoc "$docx" -f docx --extract-media=./media -o "$md_file" 2>/dev/null; then
+        if pandoc "$docx" -f docx --extract-media="./media-$filename" -o "$md_file" 2>/dev/null; then
             echo -e "  ${GREEN}✓${NC} Success: $filename.md"
             ((TOTAL_CONVERTED++))
         else

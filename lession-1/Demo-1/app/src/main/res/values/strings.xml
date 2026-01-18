@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">Demo-1</string>
+    <string name="hint_text">Nguyen Trung Hieu</string>
+    <string name="button_text">Click Me !</string>
 </resources>
