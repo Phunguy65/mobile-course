@@ -17,7 +17,7 @@ gen/
 out/
 
 # Gradle files
-.gradle
+.gradleq
 .gradle/
 build/
 

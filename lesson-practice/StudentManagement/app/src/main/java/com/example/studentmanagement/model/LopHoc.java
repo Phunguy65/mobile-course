@@ -1,0 +1,30 @@
+package com.example.studentmanagement.model;
+
+public class LopHoc {
+    private Integer id;
+    private String tenlophoc;
+
+    public Integer getId() {
+        return id;
+    }
+
+    public void setId(Integer id) {
+        this.id = id;
+    }
+
+    public String getTenlophoc() {
+        return tenlophoc;
+    }
+
+    public void setTenlophoc(String tenlophoc) {
+        this.tenlophoc = tenlophoc;
+    }
+
+    public LopHoc() {
+    }
+    public LopHoc(Integer id, String tenlophoc) {
+        this.id = id;
+        this.tenlophoc = tenlophoc;
+    }
+//getter and setter
+}
