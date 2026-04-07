@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "BroadcastReceiverDemo2"
+rootProject.name = "BroadcastReceiverDemoSecond"
 include(":app")

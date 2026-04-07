@@ -4,12 +4,15 @@ plugins {
 
 android {
     namespace = "com.example.demonetworkingandroid"
-    compileSdk = 34
-
+    compileSdk {
+        version = release(36) {
+            minorApiLevel = 1
+        }
+    }
     defaultConfig {
         applicationId = "com.example.demonetworkingandroid"
-        minSdk = 24
-        targetSdk = 34
+        minSdk = 34
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0"
 

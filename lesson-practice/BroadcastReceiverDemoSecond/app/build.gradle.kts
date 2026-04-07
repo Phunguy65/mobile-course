@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.broadcastreceiverdemo2"
+    namespace = "com.example.broadcastreceiverdemofirst"
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -11,7 +11,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.broadcastreceiverdemo2"
+        applicationId = "com.example.broadcastreceiverdemosecond"
         minSdk = 34
         targetSdk = 36
         versionCode = 1

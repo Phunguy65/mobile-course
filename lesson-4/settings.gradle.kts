@@ -1,4 +1,3 @@
 rootProject.name = "lesson-4"
-includeBuild("WIP")
+includeBuild("DemoBasicGridView")
 includeBuild("DemoAdvancedGridView")
-includeBuild("Demo1")

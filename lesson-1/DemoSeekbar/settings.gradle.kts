@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Demo-3"
+rootProject.name = "DemoSeekbar"
 include(":app")

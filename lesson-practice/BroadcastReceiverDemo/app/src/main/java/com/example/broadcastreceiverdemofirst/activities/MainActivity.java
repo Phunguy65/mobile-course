@@ -1,4 +1,4 @@
-package com.example.broadcastreceiverdemosecond.activities;
+package com.example.broadcastreceiverdemofirst.activities;
 
 import android.annotation.SuppressLint;
 import android.content.Context;
@@ -15,11 +15,11 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
-import com.example.broadcastreceiverdemosecond.R;
-import com.example.broadcastreceiverdemosecond.receivers.AirplaneModeReceiver;
-import com.example.broadcastreceiverdemosecond.receivers.BatteryReceiver;
-import com.example.broadcastreceiverdemosecond.receivers.CustomReceiver;
-import com.example.broadcastreceiverdemosecond.receivers.NetworkChangeReceiver;
+import com.example.broadcastreceiverdemofirst.R;
+import com.example.broadcastreceiverdemofirst.receivers.AirplaneModeReceiver;
+import com.example.broadcastreceiverdemofirst.receivers.BatteryReceiver;
+import com.example.broadcastreceiverdemofirst.receivers.CustomReceiver;
+import com.example.broadcastreceiverdemofirst.receivers.NetworkChangeReceiver;
 
 public class MainActivity extends AppCompatActivity {
 

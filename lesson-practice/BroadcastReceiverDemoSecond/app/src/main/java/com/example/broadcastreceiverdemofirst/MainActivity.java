@@ -1,4 +1,4 @@
-package com.example.broadcastreceiverdemosecond;
+package com.example.broadcastreceiverdemofirst;
 
 import android.content.BroadcastReceiver;
 import android.content.Context;
@@ -13,7 +13,7 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
-import com.example.broadcastreceiverdemosecond.R;
+import com.example.broadcastreceiverdemofirst.R;
 
 public class MainActivity extends AppCompatActivity {
     private static final String MY_ACTION="com.ptithcm.ACTION";

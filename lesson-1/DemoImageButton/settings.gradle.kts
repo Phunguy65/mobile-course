@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Demo-2"
+rootProject.name = "DemoImageButton"
 include(":app")
  

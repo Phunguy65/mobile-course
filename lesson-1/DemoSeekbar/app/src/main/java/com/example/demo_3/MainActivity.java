@@ -33,7 +33,7 @@ public class MainActivity extends AppCompatActivity {
         seekBar.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
             @Override
             public void onProgressChanged(SeekBar seekBar, int progress, boolean fromUser) {
-                tvProgress.setText(String.format(Locale.ENGLISH,"Progress: %d", progress));
+                tvProgress.setText(String.format(Locale.ENGLISH,"Value: %d", progress));
             }
 
             @Override

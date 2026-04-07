@@ -8,24 +8,24 @@ import android.widget.ToggleButton;
 import androidx.appcompat.app.AppCompatActivity;
 
 public class MainActivity extends AppCompatActivity {
+    ToggleButton toggleButton;
+    LinearLayout mainLayout;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
-        ToggleButton toggleButton = findViewById(R.id.toggleButton);
-        LinearLayout mainLayout = findViewById(R.id.main);
-
-        mainLayout.setBackgroundColor(Color.parseColor("#4CAF50")); // Màu xanh lá
+        toggleButton = findViewById(R.id.toggleButton);
+        mainLayout = findViewById(R.id.main);
 
         toggleButton.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
             @Override
             public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
                 if (isChecked) {
-                    mainLayout.setBackgroundColor(Color.parseColor("#F44336")); // Màu đỏ khi ON
+                    mainLayout.setBackgroundColor(Color.GREEN);
                 } else {
-                    mainLayout.setBackgroundColor(Color.parseColor("#4CAF50")); // Màu xanh lá khi OFF
+                    mainLayout.setBackgroundColor(Color.RED);
                 }
             }
         });

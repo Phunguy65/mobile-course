@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.broadcastreceiverdemo"
+    namespace = "com.example.broadcastreceiverdemofirst"
     compileSdk {
         version = release(36) {
             minorApiLevel = 1

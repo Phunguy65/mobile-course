@@ -1,8 +1,8 @@
 rootProject.name = "lesson-1"
 
-includeBuild("Demo-1")
-includeBuild("Demo-2")
-includeBuild("Demo-3")
-includeBuild("Demo-4")
-includeBuild("Demo-5")
-includeBuild("Demo-6")
+includeBuild("DemoEditText")
+includeBuild("DemoImageButton")
+includeBuild("DemoSeekbar")
+includeBuild("DemoToast")
+includeBuild("DemoToggleButton")
+includeBuild("DemoWebView")

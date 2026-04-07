@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Demo-6"
+rootProject.name = "DemoWebView"
 include(":app")
  

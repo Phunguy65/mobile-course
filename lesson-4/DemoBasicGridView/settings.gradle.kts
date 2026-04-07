@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "wip"
+rootProject.name = "DemoBasicGridView"
 include(":app")
  

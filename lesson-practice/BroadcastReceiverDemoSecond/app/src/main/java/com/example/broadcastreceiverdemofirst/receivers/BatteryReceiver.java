@@ -1,4 +1,4 @@
-package com.example.broadcastreceiverdemosecond.receivers;
+package com.example.broadcastreceiverdemofirst.receivers;
 
 import android.content.BroadcastReceiver;
 import android.content.Context;

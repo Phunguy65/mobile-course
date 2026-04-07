@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Demo-1"
+rootProject.name = "DemoEditText"
 include(":app")
  

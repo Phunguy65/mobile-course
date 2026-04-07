@@ -25,11 +25,9 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
             return insets;
         });
 
-        // Method 2: Implements OnClickListener
         btnListener = findViewById(R.id.btnToastListener);
         btnListener.setOnClickListener(this);
 
-        // Method 3: Anonymous Inner Class
         btnAnonymous = findViewById(R.id.btnToastAnonymous);
         btnAnonymous.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -39,12 +37,10 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
         });
     }
 
-    // Method 1: Called from XML
     public void showToastXml(View view) {
         Toast.makeText(this, "Toast from XML onClick", Toast.LENGTH_SHORT).show();
     }
 
-    // Method 2: Implements OnClickListener
     @Override
     public void onClick(View v) {
         if (v.getId() == R.id.btnToastListener) {

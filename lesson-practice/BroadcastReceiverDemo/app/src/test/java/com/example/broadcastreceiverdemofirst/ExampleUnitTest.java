@@ -1,4 +1,4 @@
-package com.example.broadcastreceiverdemosecond;
+package com.example.broadcastreceiverdemofirst;
 
 import org.junit.Test;
 

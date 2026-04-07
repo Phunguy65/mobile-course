@@ -28,6 +28,7 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
+import java.util.ArrayList;
 import java.util.List;
 
 public class MainActivity extends AppCompatActivity {
@@ -55,13 +56,16 @@ public class MainActivity extends AppCompatActivity {
         imgSearch = findViewById(R.id.imgSearch);
         imgSeasonForecast = findViewById(R.id.imgSeasonForecast);
         lvWeatherForecast = findViewById(R.id.lvWeatherForecast);
+
+        weatherForecastModelList = new ArrayList<>();
+        weatherAdapter = new WeatherForecastAdapter(this, weatherForecastModelList);
         lvWeatherForecast.setAdapter(weatherAdapter);
+
         GetData("Hanoi");
         imgSearch.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
                 GetData(editTextTextPersonName.getText().toString());
-//weatherAdapter.notifyDataSetChanged();
             }
         });
     }
@@ -73,15 +77,16 @@ public class MainActivity extends AppCompatActivity {
                 Volley.newRequestQueue(MainActivity.this);
         Log.d("BBB",url.toString());
         txtCityName.setText(cityName);
+        
+        // This will no longer crash because the list is initialized in onCreate
         weatherForecastModelList.clear();
+        
         JsonObjectRequest jsonObjectRequest = new
                 JsonObjectRequest(Request.Method.GET, url, null,
                 new Response.Listener<JSONObject>() {
                     @Override
                     public void onResponse(JSONObject response) {
-//String temperature =
                         try {
-                            response.getJSONObject("current").getString("temp_c");
                             String temperature =
                                     response.getJSONObject("current").getString("temp_c");
                             txtTemperature.setText(temperature+"°C");
@@ -91,7 +96,6 @@ public class MainActivity extends AppCompatActivity {
                                     response.getJSONObject("current").getJSONObject("condition").getString("icon");
                             txtCityTemperature.setText(condition);
                             Picasso.get().load("https:"+conditionicon).into(imgSeasonForecast);
-//Log.d("AAA",""+conditionicon);
                             JSONObject forecastObj =
                                     response.getJSONObject("forecast");
                             JSONObject forecast0 =
@@ -112,10 +116,9 @@ public class MainActivity extends AppCompatActivity {
                                         hourObj.getString("wind_kph");
                                 Log.d("AAA"," "+time+" "+temper+" "+img+" "+wind);
                                         weatherForecastModelList.add(new
-                                                WeatherForecastModel(time,temper,img,wind));
+                                                WeatherForecastModel(time,temper,wind, img));
                             }
                             weatherAdapter.notifyDataSetChanged();
-//Toast.makeText(MainActivity.this, "" +temperature , Toast.LENGTH_SHORT).show();
                         } catch ( JSONException e ) {
                             e.printStackTrace();
                             Log.d("AAA", "Có lổi xảy ra" + url.toString());
